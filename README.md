@@ -1,0 +1,2 @@
+# aayurlab
+for aayurvedic cosmetic 
