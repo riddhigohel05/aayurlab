@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Aayur Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">🌿 Aayur Lab</div>
+
+  <input type="text" id="search" placeholder="Search..." onkeyup="searchProducts()">
+
+  <div class="cart-icon">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</header>
+
+<!-- CATEGORY -->
+<div class="categories">
+  <button onclick="filterProducts('all')">All</button>
+  <button onclick="filterProducts('soap')">Soap</button>
+  <button onclick="filterProducts('oil')">Oils</button>
+  <button onclick="filterProducts('face')">Face</button>
+  <button onclick="filterProducts('hair')">Hair</button>
+</div>
+
+<!-- PRODUCTS -->
+<section class="products" id="product-list"></section>
+
+<!-- PRODUCT VIEW -->
+<section id="product-view" class="view hidden"></section>
+
+<!-- CART -->
+<section class="cart">
+  <h2>Cart</h2>
+  <ul id="cart-items"></ul>
+  <h3>Total: ₹<span id="total">0</span></h3>
+</section>
+
+<footer class="main-footer">
+
+  <div class="footer-content">
+
+    <!-- BRAND -->
+    <div class="footer-box">
+      <h2>🌿 Aayur Lab</h2>
+      <p>Natural Ayurvedic Products for Healthy Life</p>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-box">
+      <h3>Contact Us</h3>
+      <p>📞 +91 98765 43210</p>
+      <p>📧 aayurlab@gmail.com</p>
+      <p>📍 Ahmedabad, Gujarat</p>
+    </div>
+
+    <!-- AUTHOR -->
+    <div class="footer-box">
+      <h3>About</h3>
+      <p><strong>👩‍💻 Developed By:</strong> Riddhi Gohel</p>
+      <p><strong>🏭 Manufactured By:</strong> Dr Rohit Gohel</p>
+    </div>
+
+    <!-- SOCIAL -->
+    <div class="footer-box">
+      <h3>Follow Us</h3>
+      <p>
+        <a href="#">📸 Instagram</a><br>
+        <a href="#">📘 Facebook</a><br>
+        <a href="#">💬 WhatsApp</a>
+      </p>
+    </div>
+
+  </div>
+
+  <hr>
+
+  <p class="copyright">
+    © 2026 Aayur Lab | All Rights Reserved
+  </p>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
